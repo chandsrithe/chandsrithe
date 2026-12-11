@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Chandana Srinivasan — Aspiring Data Scientist | Biology × Data Science × AI</title>
+  <desc id="hero-desc">Minimal scientific-tech header featuring a deep navy canvas, subtle molecular network nodes, and a DNA helix motif.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0D1526" />
+      <stop offset="100%" stop-color="#131B2E" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="80%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="22%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="300" rx="14" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" rx="14" fill="url(#grid)" />
+  <rect width="1200" height="300" rx="14" fill="url(#glowCyan)" />
+  <rect width="1200" height="300" rx="14" fill="url(#glowViolet)" />
+  <rect x="1" y="1" width="1198" height="298" rx="13" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Subtle DNA Double-Helix & Molecular Data Network (Right Side) -->
+  <g transform="translate(810, 38)" opacity="0.88">
+    <!-- Data network connections -->
+    <g stroke="#334155" stroke-width="1" stroke-dasharray="3,4">
+      <line x1="25" y1="45" x2="105" y2="22" />
+      <line x1="105" y1="22" x2="195" y2="62" />
+      <line x1="25" y1="180" x2="115" y2="210" />
+      <line x1="115" y1="210" x2="210" y2="170" />
+      <line x1="265" y1="40" x2="335" y2="95" />
+      <line x1="265" y1="190" x2="335" y2="135" />
+    </g>
+
+    <!-- Helix strands -->
+    <path d="M 20,110 C 65,30 125,30 170,110 C 215,190 275,190 320,110" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-opacity="0.78" />
+    <path d="M 20,110 C 65,190 125,190 170,110 C 215,30 275,30 320,110" fill="none" stroke="#8B5CF6" stroke-width="2.2" stroke-opacity="0.72" />
+
+    <!-- Base-pair rungs -->
+    <g stroke="#14B8A6" stroke-width="1.4" stroke-opacity="0.55">
+      <line x1="55" y1="62" x2="55" y2="158" />
+      <line x1="95" y1="50" x2="95" y2="170" />
+      <line x1="135" y1="62" x2="135" y2="158" />
+      <line x1="205" y1="62" x2="205" y2="158" />
+      <line x1="245" y1="50" x2="245" y2="170" />
+      <line x1="285" y1="62" x2="285" y2="158" />
+    </g>
+
+    <!-- Nodes -->
+    <circle cx="20" cy="110" r="4.5" fill="#22D3EE" />
+    <circle cx="55" cy="62" r="3.5" fill="#14B8A6" />
+    <circle cx="55" cy="158" r="3.5" fill="#8B5CF6" />
+    <circle cx="95" cy="50" r="4" fill="#22D3EE" />
+    <circle cx="95" cy="170" r="4" fill="#8B5CF6" />
+    <circle cx="135" cy="62" r="3.5" fill="#14B8A6" />
+    <circle cx="135" cy="158" r="3.5" fill="#22D3EE" />
+    <circle cx="170" cy="110" r="5" fill="#22D3EE" />
+    <circle cx="205" cy="62" r="3.5" fill="#8B5CF6" />
+    <circle cx="205" cy="158" r="3.5" fill="#14B8A6" />
+    <circle cx="245" cy="50" r="4" fill="#8B5CF6" />
+    <circle cx="245" cy="170" r="4" fill="#22D3EE" />
+    <circle cx="285" cy="62" r="3.5" fill="#14B8A6" />
+    <circle cx="285" cy="158" r="3.5" fill="#8B5CF6" />
+    <circle cx="320" cy="110" r="4.5" fill="#22D3EE" />
+
+    <!-- Outer data-science nodes -->
+    <circle cx="105" cy="22" r="3" fill="#64748B" />
+    <circle cx="195" cy="62" r="2.8" fill="#14B8A6" />
+    <circle cx="115" cy="210" r="3" fill="#8B5CF6" />
+    <circle cx="335" cy="95" r="3.2" fill="#22D3EE" />
+    <circle cx="335" cy="135" r="3.2" fill="#14B8A6" />
+  </g>
+
+  <!-- Left Content -->
+  <g transform="translate(64, 74)">
+    <rect x="0" y="-22" width="228" height="26" rx="13" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+    <circle cx="16" cy="-9" r="4" fill="#14B8A6" />
+    <text x="29" y="-4" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">PORTFOLIO  •  @CHANDSRITHE</text>
+
+    <text x="0" y="48" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.5">Chandana Srinivasan</text>
+
+    <rect x="0" y="64" width="120" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+    <text x="0" y="102" fill="#22D3EE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" font-weight="600">Aspiring Data Scientist  |  Exploring Biology × Data Science × AI</text>
+
+    <text x="0" y="138" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Engineering student building foundations in data analytics, machine learning,</text>
+    <text x="0" y="162" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">computational biology, and security-conscious software systems.</text>
+  </g>
+</svg>
