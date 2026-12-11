@@ -108,23 +108,6 @@ Organized by technologies I have **used in coursework and projects** versus area
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chandsrithe&theme=tokyonight" alt="GitHub profile details and contribution summary for chandsrithe" width="100%" />
-
-<br />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chandsrithe&theme=tokyonight" alt="Top programming languages across chandsrithe repositories" height="175" />
-<img src="https://streak-stats.demolab.com?user=chandsrithe&theme=tokyonight&hide_border=true" alt="GitHub contribution streak statistics for chandsrithe" height="175" />
-
-</div>
-
-*If dynamic statistics cards do not load in a restricted network environment, view live activity directly at [github.com/chandsrithe](https://github.com/chandsrithe).*
-
----
-
 ## Connect With Me
 
 - **GitHub:** [github.com/chandsrithe](https://github.com/chandsrithe)
