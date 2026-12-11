@@ -95,18 +95,6 @@ Organized by technologies I have **used in coursework and projects** versus area
 
 ---
 
-## Featured Projects
-
-| Project | Description | Technologies Used |
-| :--- | :--- | :--- |
-| **[Q-BankShield](https://github.com/chandsrithe/Q-BankShield)** | Quantum-inspired secure banking simulation featuring independent PennyLane BB84 QKD eavesdropping analysis, AES-256-GCM, authenticated ephemeral ECDH (P-256), Argon2id + Email OTP, an interactive Attack Lab, and 54 automated tests. | `Python` `PennyLane` `Cryptography` `Streamlit` `SQLite` `Pytest` |
-| **[IMIpersonal](https://github.com/chandsrithe/IMIpersonal)** | Comparative ML and deep learning classification experiments (Random Forest, SVM, XGBoost, Bagging, ANN, 1D-CNN) across RDKit, Avalon, SMIFP, and Hashed Atom Pair molecular fingerprints. | `Python` `Jupyter` `Scikit-learn` `XGBoost` `TensorFlow` `RDKit` |
-| **[project_data_science](https://github.com/chandsrithe/project_data_science)** | Data science internship portfolio spanning data cleaning, exploratory data analysis, Titanic survival modeling (Decision Tree, Random Forest), and Superstore retail sales regression. | `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn` |
-| **[ZeroNetwork-Facial-Authentication](https://github.com/chandsrithe/ZeroNetwork-Facial-Authentication)** | Offline-first facial recognition and liveness verification prototype using local browser inference, encrypted WebCrypto AES-GCM vaults, and audit logging. | `HTML5` `CSS3` `JavaScript` `face-api.js` `WebCrypto` |
-| **[Sports-meet_2026-](https://github.com/chandsrithe/Sports-meet_2026-)** | Multi-page static campus sports meet web portal with event schedules, registration form validation, and feedback rating summary. | `HTML5` `CSS3` `JavaScript` |
-
----
-
 ## Currently Learning
 
 *These reflect my active study goals and developing technical direction:*
